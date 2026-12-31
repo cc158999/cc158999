@@ -94,7 +94,7 @@ def render(theme,rows):
     for mode in ['dark','light']:
         dark=mode=='dark'
         result['wall-'+mode+'.svg']=wall(theme,rows,dark)
-        for name in ['terminal','maskable','piki','activity']:
+        for name in ['stack','maskable','piki','activity']:
             filename=f'{name}-{mode}.svg'
             text=(ROOT/'scripts/base'/filename).read_text()
             for old,new in zip(COLORS['cyan'],palette):

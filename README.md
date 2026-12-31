@@ -1,6 +1,6 @@
 <p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
-  <img src="./assets/terminal-light.svg" width="100%" alt="Aifeng · iOS 和 Web 独立开发者 · Swift、iOS、UIKit、TypeScript、Node.js、NestJS、PHP、Go、MySQL、Docker、Git">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Aifeng · iOS 和 Web 独立开发者 · Swift、iOS、UIKit、HTML5、CSS、JavaScript、TypeScript、Vue、Vite、Tailwind CSS、Node.js、NestJS、Express、PHP、Go、MySQL、Python、Docker、Git、GitHub Actions">
 </picture></p>
 
 <p align="center">
