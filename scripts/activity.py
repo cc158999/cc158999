@@ -63,19 +63,16 @@ def panel(theme,days,total):
         if not i:body.append(f'<path stroke="{bg}" stroke-width="2" d="M5 4v3 M9 4v3"/>')
         body.append('</g>')
     body.append('</g>')
-    ocean=(ROOT/'scripts/ocean.txt').read_text()
-    if not dark:
-        ocean=ocean.replace('#d7e6f1','#234563').replace('#afccdf','#416c8a').replace('#e9f5ff','#143857').replace('#7898ad','#467693')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" font-family="Menlo,Consolas,monospace">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="217" viewBox="0 0 960 217" font-family="Menlo,Consolas,monospace">
 <title>GitHub contributions · {total} · {max(days)}</title>
 <defs><clipPath id="field"><rect x="26" y="74" width="910" height="123"/></clipPath></defs>
-<rect width="960" height="328" rx="16" fill="{bg}"/>
+<rect width="960" height="217" rx="16" fill="{bg}"/>
 <text x="28" y="40" font-size="17" fill="{accent}">$ git log --graph</text>
 <text x="932" y="40" text-anchor="end" font-size="16" fill="{ink}">{total} contributions · 12 months</text>
-<path d="M28 57H932 M28 212H932" stroke="{sub}" opacity=".25"/>
+<path d="M28 57H932" stroke="{sub}" opacity=".25"/>
 <style>{''.join(styles)}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}.snake{{display:none}}}}</style>
 {''.join(body)}
-{ocean}</svg>'''
+</svg>'''
 
 def main():
     if len(sys.argv)>1: data=Path(sys.argv[1]).read_text()
@@ -89,6 +86,6 @@ def main():
     for theme in ('light','dark'):
         source=panel(theme,calendar.days,count.group(1))
         ET.fromstring(source)
-        (ROOT/f'assets/activity-{theme}.svg').write_text(source)
+        (ROOT/f'scripts/base/activity-{theme}.svg').write_text(source)
     print(min(calendar.days),max(calendar.days),len(calendar.days),count.group(1))
 if __name__=='__main__':main()

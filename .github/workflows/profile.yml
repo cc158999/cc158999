@@ -1,22 +1,37 @@
-name: Refresh public contribution calendar
+name: Profile, guestbook and themes
 on:
   schedule:
     - cron: '23 3 * * *'
   workflow_dispatch:
+  issues:
+    types: [opened, edited, labeled, unlabeled, closed, reopened, deleted, transferred]
 permissions:
   contents: write
-concurrency: profile-refresh
+  issues: read
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/activity.py
-      - name: Publish updated calendar if changed
+        with:
+          ref: main
+      - name: Refresh contributions
+        if: github.event_name != 'issues'
+        continue-on-error: true
+        run: python3 scripts/activity.py
+      - name: Render moderated messages and theme
+        env:
+          GH_TOKEN: ${{ github.token }}
+          THEME_LOCK: ${{ vars.THEME_LOCK }}
+        run: python3 scripts/wall.py
+      - name: Publish changed panels
         run: |
-          git add assets/activity-dark.svg assets/activity-light.svg
+          git add scripts/base/activity-*.svg assets/*-dark.svg assets/*-light.svg
           if ! git diff --cached --quiet; then
-            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update public activity panels'
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public profile panels'
             git push
           fi
