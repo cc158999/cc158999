@@ -1,0 +1,22 @@
+name: Refresh public contribution calendar
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile-refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/activity.py
+      - name: Publish updated calendar if changed
+        run: |
+          git add assets/activity-dark.svg assets/activity-light.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update public activity panels'
+            git push
+          fi
