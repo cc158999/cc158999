@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="255" viewBox="0 0 960 255">
+<title>AIFENG · Independent Developer</title>
+<defs>
+<linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e7eaed"/></linearGradient>
+<linearGradient id="silver" x2="50%" spreadMethod="repeat"><stop stop-color="#8d959f"/><stop offset=".5" stop-color="#d6dbe0"/><stop offset="1" stop-color="#8d959f"/></linearGradient>
+<linearGradient id="silk" gradientUnits="userSpaceOnUse" x1="0" x2="960"><stop stop-color="#7b8894"/><stop offset=".3" stop-color="#aeb5be" stop-opacity="0"/><stop offset=".7" stop-color="#aeb5be" stop-opacity="0"/><stop offset="1" stop-color="#7b8894"/></linearGradient>
+</defs>
+<style>
+@keyframes drift{to{transform:translateX(-960px)}}
+@keyframes breathe{0%,100%{transform:translateY(-13px) rotate(-4deg)}50%{transform:translateY(14px) rotate(5deg)}}
+@keyframes ripple{from{stroke-dashoffset:0}to{stroke-dashoffset:-640}}
+.w{animation:drift 12s linear infinite}
+.f{animation:breathe 12s ease-in-out infinite;transform-origin:480px 120px}
+.r{stroke-dasharray:90 550;animation:ripple 6s linear infinite}
+@media(prefers-reduced-motion:reduce){.w,.f,.r{animation:none!important}}
+</style>
+<path class="w" style="animation-direction:normal;animation-duration:12s" fill="#383d44" d="M0 -2V241.53C40 246.33 80 248.84 120 248.23C160 247.62 200 244.07 240 239.83C280 235.60 320 230.92 360 227.24C400 223.56 440 220.74 480 218.34C520 215.93 560 213.77 600 212.36C640 210.95 680 210.47 720 212.30C760 214.13 800 218.46 840 224.17C880 229.88 920 236.72 960 241.53C1000 246.33 1040 248.84 1080 248.23C1120 247.62 1160 244.07 1200 239.83C1240 235.60 1280 230.92 1320 227.24C1360 223.56 1400 220.74 1440 218.34C1480 215.93 1520 213.77 1560 212.36C1600 210.95 1640 210.47 1680 212.30C1720 214.13 1760 218.46 1800 224.17C1840 229.88 1880 236.72 1920 241.53V-2Z"/>
+<path class="w" style="animation-direction:reverse;animation-duration:12s" fill="#717882" d="M0 -2V225.78C40 219.94 80 213.48 120 209.29C160 205.11 200 203.32 240 203.78C280 204.24 320 206.69 360 209.37C400 212.04 440 214.85 480 217.65C520 220.45 560 223.45 600 226.88C640 230.32 680 234.20 720 236.79C760 239.38 800 240.39 840 238.46C880 236.53 920 231.63 960 225.78C1000 219.94 1040 213.48 1080 209.29C1120 205.11 1160 203.32 1200 203.78C1240 204.24 1280 206.69 1320 209.37C1360 212.04 1400 214.85 1440 217.65C1480 220.45 1520 223.45 1560 226.88C1600 230.32 1640 234.20 1680 236.79C1720 239.38 1760 240.39 1800 238.46C1840 236.53 1880 231.63 1920 225.78V-2Z"/>
+<path class="w" style="animation-direction:normal;animation-duration:6s" fill="url(#silver)" d="M0 -2V195.44C40 192.62 80 192.62 120 195.12C160 197.62 200 202.35 240 206.77C280 211.19 320 215.12 360 217.78C400 220.45 440 222.05 480 223.33C520 224.61 560 225.70 600 225.94C640 226.18 680 225.34 720 222.46C760 219.58 800 214.56 840 209.16C880 203.75 920 198.26 960 195.44C1000 192.62 1040 192.62 1080 195.12C1120 197.62 1160 202.35 1200 206.77C1240 211.19 1280 215.12 1320 217.78C1360 220.45 1400 222.05 1440 223.33C1480 224.61 1520 225.70 1560 225.94C1600 226.18 1640 225.34 1680 222.46C1720 219.58 1760 214.56 1800 209.16C1840 203.75 1880 198.26 1920 195.44V-2Z"/>
+<path class="w" style="animation-direction:reverse;animation-duration:12s" fill="url(#paper)" d="M0 -2V193.10C40 197.74 80 203.59 120 207.82C160 212.05 200 214.48 240 214.79C280 215.10 320 213.53 360 211.71C400 209.89 440 207.97 480 206.11C520 204.26 560 202.26 600 199.49C640 196.72 680 193.09 720 190.00C760 186.90 800 184.62 840 184.98C880 185.34 920 188.47 960 193.10C1000 197.74 1040 203.59 1080 207.82C1120 212.05 1160 214.48 1200 214.79C1240 215.10 1280 213.53 1320 211.71C1360 209.89 1400 207.97 1440 206.11C1480 204.26 1520 202.26 1560 199.49C1600 196.72 1640 193.09 1680 190.00C1720 186.90 1760 184.62 1800 184.98C1840 185.34 1880 188.47 1920 193.10V-2Z"/>
+<g class="f" style="animation-delay:-0s" fill="none" stroke="url(#silk)" stroke-width=".9">
+<path opacity=".38" d="M-100 12 C132 10 72 145 363 147.0 l0 0"/>
+<path opacity=".38" d="M-100 18 C132 12 72 147 363 147.4 l0 0"/>
+<path opacity=".38" d="M-100 24 C132 14 72 149 363 147.8 l0 0"/>
+<path opacity=".38" d="M-100 30 C132 16 72 151 363 148.2 l0 0"/>
+<path opacity=".38" d="M-100 36 C132 18 72 153 363 148.6 l0 0"/>
+<path opacity=".38" d="M-100 42 C132 20 72 155 363 149.0 l0 0"/>
+<path opacity=".38" d="M-100 48 C132 22 72 157 363 149.4 l0 0"/>
+<path class="r" style="animation-delay:-4.2s" d="M-100 48 C132 22 72 157 363 149.4 l0 0"/>
+<path opacity=".38" d="M-100 54 C132 24 72 159 363 149.8 l0 0"/>
+<path opacity=".38" d="M-100 60 C132 26 72 161 363 150.2 l0 0"/>
+<path opacity=".38" d="M-100 66 C132 28 72 163 363 150.6 l0 0"/>
+<path opacity=".38" d="M-100 72 C132 30 72 165 363 151.0 l0 0"/>
+<path opacity=".38" d="M-100 78 C132 32 72 167 363 151.4 l0 0"/>
+<path opacity=".38" d="M-100 84 C132 34 72 169 363 151.8 l0 0"/>
+<path opacity=".38" d="M-100 90 C132 36 72 171 363 152.2 l0 0"/>
+<path opacity=".38" d="M-100 96 C132 38 72 173 363 152.6 l0 0"/>
+<path opacity=".38" d="M-100 102 C132 40 72 175 363 153.0 l0 0"/>
+<path opacity=".38" d="M-100 108 C132 42 72 177 363 153.4 l0 0"/>
+<path opacity=".38" d="M-100 114 C132 44 72 179 363 153.8 l0 0"/>
+<path class="r" style="animation-delay:-11.9s" d="M-100 114 C132 44 72 179 363 153.8 l0 0"/>
+<path opacity=".38" d="M-100 120 C132 46 72 181 363 154.2 l0 0"/>
+<path opacity=".38" d="M-100 126 C132 48 72 183 363 154.6 l0 0"/>
+<path opacity=".38" d="M-100 132 C132 50 72 185 363 155.0 l0 0"/>
+<path opacity=".38" d="M-100 138 C132 52 72 187 363 155.4 l0 0"/>
+<path opacity=".38" d="M-100 144 C132 54 72 189 363 155.8 l0 0"/>
+<path opacity=".38" d="M-100 150 C132 56 72 191 363 156.2 l0 0"/>
+<path opacity=".38" d="M-100 156 C132 58 72 193 363 156.6 l0 0"/>
+<path class="r" style="animation-delay:-16.8s" d="M-100 156 C132 58 72 193 363 156.6 l0 0"/>
+<path opacity=".38" d="M-100 162 C132 60 72 195 363 157.0 l0 0"/>
+<path opacity=".38" d="M-100 168 C132 62 72 197 363 157.4 l0 0"/>
+<path opacity=".38" d="M-100 174 C132 64 72 199 363 157.8 l0 0"/>
+</g>
+<g class="f" style="animation-delay:-5s" fill="none" stroke="url(#silk)" stroke-width=".9">
+<path opacity=".38" d="M620 -70 C848 -100 766 142 1060 165"/>
+<path opacity=".38" d="M620 -70 C848 -95 766 139 1060 160"/>
+<path opacity=".38" d="M620 -70 C848 -90 766 136 1060 155"/>
+<path opacity=".38" d="M620 -70 C848 -85 766 133 1060 150"/>
+<path opacity=".38" d="M620 -70 C848 -80 766 130 1060 145"/>
+<path opacity=".38" d="M620 -70 C848 -75 766 127 1060 140"/>
+<path opacity=".38" d="M620 -70 C848 -70 766 124 1060 135"/>
+<path class="r" style="animation-delay:-4.2s" d="M620 -70 C848 -70 766 124 1060 135"/>
+<path opacity=".38" d="M620 -70 C848 -65 766 121 1060 130"/>
+<path opacity=".38" d="M620 -70 C848 -60 766 118 1060 125"/>
+<path opacity=".38" d="M620 -70 C848 -55 766 115 1060 120"/>
+<path opacity=".38" d="M620 -70 C848 -50 766 112 1060 115"/>
+<path opacity=".38" d="M620 -70 C848 -45 766 109 1060 110"/>
+<path opacity=".38" d="M620 -70 C848 -40 766 106 1060 105"/>
+<path opacity=".38" d="M620 -70 C848 -35 766 103 1060 100"/>
+<path opacity=".38" d="M620 -70 C848 -30 766 100 1060 95"/>
+<path opacity=".38" d="M620 -70 C848 -25 766 97 1060 90"/>
+<path opacity=".38" d="M620 -70 C848 -20 766 94 1060 85"/>
+<path opacity=".38" d="M620 -70 C848 -15 766 91 1060 80"/>
+<path class="r" style="animation-delay:-11.9s" d="M620 -70 C848 -15 766 91 1060 80"/>
+<path opacity=".38" d="M620 -70 C848 -10 766 88 1060 75"/>
+<path opacity=".38" d="M620 -70 C848 -5 766 85 1060 70"/>
+<path opacity=".38" d="M620 -70 C848 0 766 82 1060 65"/>
+<path opacity=".38" d="M620 -70 C848 5 766 79 1060 60"/>
+<path opacity=".38" d="M620 -70 C848 10 766 76 1060 55"/>
+<path opacity=".38" d="M620 -70 C848 15 766 73 1060 50"/>
+<path opacity=".38" d="M620 -70 C848 20 766 70 1060 45"/>
+<path class="r" style="animation-delay:-16.8s" d="M620 -70 C848 20 766 70 1060 45"/>
+<path opacity=".38" d="M620 -70 C848 25 766 67 1060 40"/>
+<path opacity=".38" d="M620 -70 C848 30 766 64 1060 35"/>
+<path opacity=".38" d="M620 -70 C848 35 766 61 1060 30"/>
+</g>
+<g fill="#0b0c0e" transform="translate(20 0)">
+<path d="M225 100L369 39L347 93H329L340 69L270 99L302 109L314 140L324 116H342L313 184L289 121Z"/>
+<text x="360" y="137" font-family="Helvetica Neue,Arial,sans-serif" font-weight="bold" font-size="88" letter-spacing="-4" textLength="305" lengthAdjust="spacingAndGlyphs">AIFENG</text>
+<text x="365" y="166" font-family="Menlo,monospace" font-weight="600" font-size="14" textLength="295" lengthAdjust="spacingAndGlyphs">INDEPENDENT DEVELOPER</text>
+</g></svg>
