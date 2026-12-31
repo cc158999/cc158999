@@ -9,8 +9,8 @@
 </p>
 
 <p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img src="./assets/activity-light.svg" width="100%" alt="过去一年的 GitHub 公开贡献日历、贪吃蛇">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+  <img src="./assets/contributions-light.svg" width="100%" alt="过去一年的 GitHub 公开贡献日历、贪吃蛇">
 </picture></p>
 
 <p><picture>

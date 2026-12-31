@@ -104,7 +104,7 @@ def render(theme,rows):
                 tint=palette[0 if dark else 1]
                 for k,color in enumerate(['#285070','#287ba2','#45b9d9','#8cefff'] if dark else ['#a6d5ed','#64b5dc','#2289bc','#005c91']):
                     text=text.replace('fill="'+color+'"',f'fill="{tint}" fill-opacity="{[.32,.53,.76,1][k]}"')
-            result[filename]=text
+            result[filename.replace("activity-", "contributions-")]=text
     for svg in result.values():
         ET.fromstring(svg)
     return result
